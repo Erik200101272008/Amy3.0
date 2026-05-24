@@ -1,0 +1,6 @@
+{
+  "name": "AMY",
+  "description": "AMY - Okos AI asszisztens és intelligens To-Do lista magyar nyelven, állítható sötét és világos móddal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
